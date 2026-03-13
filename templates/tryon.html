@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/tryon/" method="POST" enctype="multipart/form-data">
+    {% csrf_token %}
+    <label>User Image:</label>
+    <input type="file" name="user_image" required><br><br>
+
+    <label>Product Image:</label>
+    <input type="file" name="product_image" required><br><br>
+
+    <button type="submit">Send to AI</button>
+</form>
+</body>
+</html>
