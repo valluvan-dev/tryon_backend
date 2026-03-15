@@ -39,7 +39,10 @@ def send_to_ai(request):
                 job_id=data.get("job_id", ""),
                 status="completed"
             )
-            return render(request, "result.html", {"data": data})
+            return render(request, "result.html", {
+    "data": data,
+    "result_image_url": f"http://127.0.0.1:8001/result/{data['job_id']}"
+})
 
         except requests.exceptions.RequestException as e:
             return JsonResponse({"error": str(e)}, status=500)

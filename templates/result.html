@@ -10,6 +10,14 @@
     <p>Status: {{ data.status }}</p>
     <p>Job ID: {{ data.job_id }}</p>
     <p>Processing Time: {{ data.processing_time }}s</p>
+
+    {% if result_image_url %}
+        <div>
+            <h3>Processed Result:</h3>
+            <img src="{{ result_image_url }}" style="max-width:600px; border:2px solid green;">
+        </div>
+    {% endif %}
+    
     <a href="/tryon/">Back</a>
 </body>
 </html>
